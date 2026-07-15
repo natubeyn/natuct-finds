@@ -1,0 +1,119 @@
+* { box-sizing: border-box; }
+:root {
+  --ink: #17202a;
+  --muted: #667085;
+  --surface: #ffffff;
+  --soft: #f4f7fb;
+  --line: #e5e9f0;
+  --accent: #6d3df5;
+  --accent-dark: #5124d6;
+  --warm: #ffb25b;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--surface);
+  line-height: 1.65;
+}
+a { color: inherit; }
+.container { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; }
+.logo { text-decoration: none; font-size: 1.2rem; font-weight: 800; letter-spacing: -.03em; }
+.logo span { color: var(--accent); }
+.nav { display: flex; gap: 28px; align-items: center; }
+.nav a { text-decoration: none; font-weight: 600; font-size: .95rem; }
+.nav a:hover { color: var(--accent); }
+.menu-toggle { display: none; border: 0; background: transparent; font-size: 1.5rem; }
+.hero { padding: 96px 0 72px; background: linear-gradient(135deg,#f7f5ff 0%,#fff 58%,#fff8ef 100%); }
+.hero-grid { display: grid; grid-template-columns: 1.35fr .8fr; gap: 64px; align-items: center; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-weight: 800; font-size: .76rem; color: var(--accent); margin: 0 0 12px; }
+.eyebrow.light { color: #d8ccff; }
+h1, h2, h3, h4 { line-height: 1.15; margin-top: 0; }
+h1 { font-size: clamp(2.7rem, 7vw, 5.4rem); letter-spacing: -.065em; margin-bottom: 22px; max-width: 780px; }
+h2 { font-size: clamp(2rem, 4vw, 3.15rem); letter-spacing: -.045em; margin-bottom: 16px; }
+h3 { font-size: 1.2rem; }
+.hero-copy { max-width: 680px; color: var(--muted); font-size: 1.15rem; }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin: 30px 0 18px; }
+.button { display: inline-block; padding: 13px 19px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+.button.primary { background: var(--accent); color: white; }
+.button.primary:hover { background: var(--accent-dark); }
+.button.secondary { border: 1px solid var(--line); background: white; }
+.small-note { color: var(--muted); font-size: .84rem; }
+.hero-card {
+  padding: 34px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 0 24px 60px rgba(33,25,70,.10);
+}
+.hero-card-icon {
+  width: 48px; height: 48px; display: grid; place-items: center;
+  border-radius: 14px; background: #ece7ff; color: var(--accent);
+  font-weight: 900; margin-bottom: 24px;
+}
+.hero-card ul { padding-left: 20px; margin-bottom: 0; color: var(--muted); }
+.section { padding: 82px 0; }
+.section.alt { background: var(--soft); }
+.section-heading { max-width: 700px; margin-bottom: 34px; }
+.section-heading p:last-child { color: var(--muted); }
+.category-grid, .guide-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.category-card, .guide-card {
+  background: white; border: 1px solid var(--line); border-radius: 18px; padding: 25px;
+}
+.category-card p, .guide-card p { color: var(--muted); }
+.category-icon { font-size: 1.7rem; margin-bottom: 18px; }
+.guide-grid { grid-template-columns: repeat(3,1fr); }
+.guide-card { display: flex; flex-direction: column; min-height: 270px; }
+.guide-card a { margin-top: auto; color: var(--accent); font-weight: 800; text-decoration: none; }
+.tag {
+  width: fit-content; color: var(--accent); background: #ece7ff;
+  font-size: .72rem; font-weight: 800; padding: 5px 9px; border-radius: 999px; margin-bottom: 18px;
+}
+.trust-box { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.trust-box > p { color: var(--muted); font-size: 1.08rem; }
+.newsletter { background: #221543; color: white; padding: 60px 0; }
+.newsletter-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+.newsletter p { color: #d7d2e6; }
+.newsletter form { display: flex; gap: 10px; }
+.newsletter input { flex: 1; padding: 14px 15px; border-radius: 10px; border: 0; font: inherit; }
+.newsletter button { padding: 14px 18px; border: 0; border-radius: 10px; font: inherit; font-weight: 800; background: var(--warm); cursor: pointer; }
+.site-footer { background: #0f1218; color: white; padding: 54px 0 26px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
+.footer-grid p { color: #9ba3af; }
+.footer-grid h4 { margin-bottom: 14px; }
+.footer-grid > div:not(:first-child) { display: flex; flex-direction: column; gap: 8px; }
+.footer-grid a { color: #c4cad4; text-decoration: none; }
+.footer-logo { display: inline-block; margin-bottom: 8px; }
+.copyright { border-top: 1px solid #252b35; margin-top: 35px; padding-top: 22px; color: #8e97a3; font-size: .88rem; }
+.page-hero { padding: 76px 0 40px; background: var(--soft); }
+.page-content { padding: 55px 0 90px; }
+.prose { max-width: 790px; }
+.prose h2 { font-size: 1.7rem; margin-top: 38px; }
+.prose p, .prose li { color: #4f5968; }
+.notice { padding: 18px; border-left: 4px solid var(--accent); background: #f4f0ff; border-radius: 8px; }
+.article-meta { color: var(--muted); font-size: .9rem; margin-bottom: 28px; }
+.product-box { border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin: 26px 0; }
+.product-link { display: inline-block; margin-top: 10px; color: var(--accent); font-weight: 800; text-decoration: none; }
+@media (max-width: 850px) {
+  .hero-grid, .trust-box, .newsletter-inner { grid-template-columns: 1fr; }
+  .category-grid { grid-template-columns: repeat(2,1fr); }
+  .guide-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: white; padding: 20px; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; }
+  .nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { padding-top: 66px; }
+  .category-grid, .footer-grid { grid-template-columns: 1fr; }
+  .newsletter form { flex-direction: column; }
+}

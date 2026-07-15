@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Natuct Finds shares practical product recommendations, simple buying guides, and useful everyday deals." />
+  <title>Natuct Finds | Practical Product Recommendations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Natuct<span>Finds</span></a>
+      <button class="menu-toggle" aria-label="Open navigation">☰</button>
+      <nav class="nav">
+        <a href="#guides">Buying Guides</a>
+        <a href="#categories">Categories</a>
+        <a href="about.html">About</a>
+        <a href="disclosure.html">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Practical picks. Clear explanations.</p>
+          <h1>Find products worth your money.</h1>
+          <p class="hero-copy">
+            Straightforward recommendations for technology, home essentials,
+            coffee gear, and everyday products—without the confusing jargon.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#guides">Explore buying guides</a>
+            <a class="button secondary" href="about.html">How we choose</a>
+          </div>
+          <p class="small-note">Some links may be affiliate links. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">✓</div>
+          <h2>What you can expect</h2>
+          <ul>
+            <li>Useful product comparisons</li>
+            <li>Simple pros and cons</li>
+            <li>Recommendations for different budgets</li>
+            <li>Clear affiliate disclosures</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Browse by category</p>
+          <h2>Everyday products, carefully organized</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <div class="category-icon">💻</div>
+            <h3>Technology</h3>
+            <p>Laptops, accessories, displays, audio gear, and useful electronics.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">☕</div>
+            <h3>Coffee & Café</h3>
+            <p>Coffee makers, grinders, storage, café tools, and serving essentials.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">🏠</div>
+            <h3>Home</h3>
+            <p>Practical products for cleaning, organization, comfort, and daily use.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">🎒</div>
+            <h3>Everyday Essentials</h3>
+            <p>Reliable items for work, travel, fitness, and personal organization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="guides">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Featured guides</p>
+          <h2>Starter content for your affiliate site</h2>
+          <p>You can replace these sample cards with your first real articles and affiliate links.</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <span class="tag">Technology</span>
+            <h3>How to choose a laptop for everyday use</h3>
+            <p>Focus on battery life, memory, screen quality, and overall value instead of marketing terms.</p>
+            <a href="article-laptop-guide.html">Read guide →</a>
+          </article>
+          <article class="guide-card">
+            <span class="tag">Coffee</span>
+            <h3>What to look for in a home coffee grinder</h3>
+            <p>A simple explanation of burr types, grind settings, capacity, and cleaning.</p>
+            <a href="article-coffee-grinder.html">Read guide →</a>
+          </article>
+          <article class="guide-card">
+            <span class="tag">Home</span>
+            <h3>Five useful products for a cleaner workspace</h3>
+            <p>Practical organization and cleaning ideas for a more comfortable setup.</p>
+            <a href="article-workspace.html">Read guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container trust-box">
+        <div>
+          <p class="eyebrow">Our approach</p>
+          <h2>Recommendations should be useful, not pushy.</h2>
+        </div>
+        <p>
+          Natuct Finds aims to explain who a product is for, where it may fall short,
+          and what factors matter before buying. Affiliate relationships do not change
+          the price you pay.
+        </p>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <p class="eyebrow light">Stay updated</p>
+          <h2>New guides and useful finds</h2>
+          <p>This form is a visual placeholder until you connect an email service.</p>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Email signup will be connected later.');">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html">Natuct<span>Finds</span></a>
+        <p>Practical recommendations for everyday purchases.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="disclosure.html">Affiliate Disclosure</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      © <span id="year"></span> Natuct Finds. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
